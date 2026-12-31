@@ -1,5 +1,7 @@
 # InfraTales | AWS CDK Serverless Document Processing: VPC Endpoints, Lambda Authorizers, and DynamoDB Streams in TypeScript
 
+> **Status: diagram-only reference.** This repo contains diagrams and docs only — there is no deployable CDK code here, so the generic getting-started/deployment commands below do not apply to this repo as-is. For the maintained implementation, see [aws-cdk-private-lambda-document-intake](https://github.com/InfraTales/aws-cdk-private-lambda-document-intake). More from the author: [rahulladumor.com](https://rahulladumor.com).
+
 **AWS CDK TYPESCRIPT reference architecture — serverless pillar | intermediate level**
 
 > Your team needs to onboard customer documents through an API, process them automatically, and keep a full audit trail — but wiring up S3 events, Lambda authorizers, DynamoDB Streams, and VPC endpoints without creating a security or cost mess is harder than it looks. Most teams either skip the VPC entirely (and regret it at the compliance review) or throw everything in one Lambda and one IAM role with wildcard permissions. This project lays out a CDK TypeScript stack that does it right from day one: least-privilege roles per function, Gateway endpoints to avoid NAT charges, and on-demand DynamoDB so you're not paying for idle capacity.
